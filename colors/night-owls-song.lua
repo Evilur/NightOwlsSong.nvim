@@ -19,6 +19,7 @@ vim.o.background = 'dark'
 local modules = {
     'basic',
     'bufferline',
+    'dashboard',
     'diagnostic',
     'dialog',
     'diff',
