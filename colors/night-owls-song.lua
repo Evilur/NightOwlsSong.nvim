@@ -36,12 +36,5 @@ local modules = {
 -- Import --
 ------------
 for _, module in ipairs(modules) do
-    require('night-owls-song.' .. module)
-end
-
----------------------
--- Clear the cache --
----------------------
-for _, module in ipairs(modules) do
-    package.loaded['night-owls-song.' .. module] = nil
+    require('night-owls-song.' .. module)()
 end
