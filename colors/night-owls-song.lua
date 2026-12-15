@@ -16,6 +16,7 @@ vim.g.colors_name = 'night-owls-song'
 local modules = {
     'basic',
     'bufferline',
+    'devicons',
     'diagnostic',
     'dialog',
     'diff',
